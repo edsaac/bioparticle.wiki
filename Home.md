@@ -7,3 +7,5 @@
               |_|
 ```
 ## **a PFLOTRAN Reaction Sandbox for virus transport**
+
+<img src="./images/virusBlob.gif" alt="gifBiopartcile" width="600"/>
